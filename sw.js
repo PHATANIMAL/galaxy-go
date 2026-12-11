@@ -1,4 +1,4 @@
-const CACHE = 'galaxy-go-shell-v2';
+const CACHE = 'galaxy-go-shell-v3';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
