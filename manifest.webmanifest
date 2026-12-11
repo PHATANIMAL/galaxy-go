@@ -1,0 +1,15 @@
+{
+  "name": "Galaxy Go",
+  "short_name": "Galaxy Go",
+  "description": "Roll the ring, build a space station, and play short mini-games.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#100c28",
+  "theme_color": "#140c2e",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
